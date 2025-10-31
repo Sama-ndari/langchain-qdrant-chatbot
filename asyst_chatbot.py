@@ -6,6 +6,7 @@ from langchain.chat_models import ChatOpenAI
 from qdrant_client import QdrantClient
 from config import QDRANT_URL, COLLECTION_NAME, EMBEDDING_MODEL, LLM_MODEL, BOT_NAME
 
+
 try:
     # --- Connect to Qdrant ---
     qdrant = QdrantClient(url=QDRANT_URL)
