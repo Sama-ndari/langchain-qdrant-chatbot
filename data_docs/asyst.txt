@@ -1,0 +1,5 @@
+"ASYST est une entreprise de développement logiciel basée à Bujumbura.",
+"Notre politique de congé permet 20 jours de congé annuel par employé.",
+"Le service technique d’ASYST gère les déploiements cloud et la cybersécurité.",
+"ASYST a été fondée en 2020 par des ingénieurs passionnés.",
+"Les employés d’ASYST peuvent télétravailler jusqu’à 3 jours par semaine.",
